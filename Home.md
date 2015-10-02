@@ -13,3 +13,9 @@ Welcome to the sop.coffee-resque.d wiki!
 #system integration
 - [[Schnittstellen]]
 - 'steckbare' [[Protokolle]] 
+
+---
+### Meta
+der hilfreichste link ist wohl dieser: https://help.github.com/articles/adding-links-to-wikis/
+
+---
