@@ -1,5 +1,6 @@
-#home
+#NavSection
+up: [[Home]]
 
-<WikiTest> wikitest
+---
 
-<PersRogera> rogera
+wiki test Nr 2
