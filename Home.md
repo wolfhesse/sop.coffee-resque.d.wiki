@@ -18,4 +18,5 @@ Welcome to the sop.coffee-resque.d wiki!
 ### Meta
 der hilfreichste link ist wohl dieser: https://help.github.com/articles/adding-links-to-wikis/
 cloning and working offline: https://help.github.com/articles/adding-and-editing-wiki-pages-locally/
+
 ---
