@@ -1,5 +1,6 @@
-nav
-Home
+### Navigation
+up: [[Home]]
+
 ---
 
 
