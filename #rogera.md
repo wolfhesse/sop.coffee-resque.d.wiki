@@ -1,4 +1,4 @@
 #wikitest
 
-wikitest
+<wikitest|wikitest>
 
