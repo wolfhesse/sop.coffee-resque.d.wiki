@@ -1,5 +1,0 @@
-#home
-
-#wikitest
-
-#rogera
